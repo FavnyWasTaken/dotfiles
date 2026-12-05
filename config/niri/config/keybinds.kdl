@@ -1,0 +1,76 @@
+binds {
+    Mod+T { spawn "kitty"; }
+    Mod+W { spawn "librewolf"; }
+    Mod+E { spawn "kitty" "-e" "yazi"; }
+    Mod+M { spawn "kitty" "-e" "ncmpcpp"; }
+    Mod+P { spawn "prismlauncher"; }
+    Mod+D { spawn "equibop"; }
+    Mod+C { spawn "kitty" "-e" "nvim"; }
+    Mod+G { spawn "an-anime-game-launcher"; }
+    Mod+Backspace { toggle-overview; }
+    Mod+Q { close-window; }
+    Mod+F { maximize-window-to-edges; }
+    Mod+X { toggle-window-floating; }
+
+    XF86MonBrightnessDown { spawn "serpantinum" "brightness" "lower"; }
+    XF86MonBrightnessUp { spawn "serpantinum" "brightness" "raise"; }
+
+    Mod+Shift+S { spawn "serpantinum" "screenshot"; }
+    Shift+Print { spawn "serpantinum" "screenshot" "--edit"; }
+    Mod+Print { spawn "serpantinum" "screenshot" "--full"; }
+    Mod+Shift+Print { spawn "serpantinum" "screenshot" "--full" "--edit"; }
+
+    XF86PowerOff { spawn "serpantinum" "lock"; }
+    Mod+L { spawn "serpantinum" "lock"; }
+
+    F5 { spawn "playerctl" "play-pause"; }
+    F6 { spawn "playerctl" "previous"; }
+    F7 { spawn "playerctl" "next"; }
+    XF86AudioPause { spawn "playerctl" "play-pause"; }
+    XF86AudioPlay { spawn "playerctl" "play-pause"; }
+    XF86AudioPrev { spawn "playerctl" "previous"; }
+    XF86AudioNext { spawn "playerctl" "next"; }
+    XF86AudioMicMute { spawn "serpantinum" "volume" "mic-toggle"; }
+    XF86AudioMute { spawn "serpantinum" "volume" "mute-toggle"; }
+    XF86AudioLowerVolume { spawn "serpantinum" "volume" "lower"; }
+    XF86AudioRaiseVolume { spawn "serpantinum" "volume" "raise"; }
+
+    Mod+Shift+Ctrl+R { spawn "serpantinum" "reload"; }
+    Mod+V { spawn "serpantinum" "msg" "toggle" "clipboard"; }
+    Mod+Space { spawn "serpantinum" "msg" "toggle" "launcher"; }
+    Mod+N { spawn "serpantinum" "msg" "toggle" "system"; }
+    Mod+S { spawn "serpantinum" "msg" "toggle" "calendar"; }
+    Mod+Z { spawn "serpantinum" "msg" "toggle" "volume"; }
+
+    Mod+Ctrl+Left { move-column-left; }
+    Mod+Ctrl+Right { move-column-right; }
+    Mod+Ctrl+Up { move-column-to-workspace-up; }
+    Mod+Ctrl+Down { move-column-to-workspace-down; }
+
+    Mod+Left { set-column-width "-5%"; }
+    Mod+Right { set-column-width "+5%"; }
+    Mod+Up { set-window-height "-5%"; }
+    Mod+Down { set-window-height "+5%"; }
+
+    Mod+1 { spawn "serpantinum" "msg" "workspace" "1"; }
+    Mod+2 { spawn "serpantinum" "msg" "workspace" "2"; }
+    Mod+3 { spawn "serpantinum" "msg" "workspace" "3"; }
+    Mod+4 { spawn "serpantinum" "msg" "workspace" "4"; }
+    Mod+5 { spawn "serpantinum" "msg" "workspace" "5"; }
+    Mod+6 { spawn "serpantinum" "msg" "workspace" "6"; }
+    Mod+7 { spawn "serpantinum" "msg" "workspace" "7"; }
+    Mod+8 { spawn "serpantinum" "msg" "workspace" "8"; }
+    Mod+9 { spawn "serpantinum" "msg" "workspace" "9"; }
+    Mod+0 { spawn "serpantinum" "msg" "workspace" "10"; }
+
+    Mod+Shift+1 { spawn "serpantinum" "msg" "workspace" "1" "move"; }
+    Mod+Shift+2 { spawn "serpantinum" "msg" "workspace" "2" "move"; }
+    Mod+Shift+3 { spawn "serpantinum" "msg" "workspace" "3" "move"; }
+    Mod+Shift+4 { spawn "serpantinum" "msg" "workspace" "4" "move"; }
+    Mod+Shift+5 { spawn "serpantinum" "msg" "workspace" "5" "move"; }
+    Mod+Shift+6 { spawn "serpantinum" "msg" "workspace" "6" "move"; }
+    Mod+Shift+7 { spawn "serpantinum" "msg" "workspace" "7" "move"; }
+    Mod+Shift+8 { spawn "serpantinum" "msg" "workspace" "8" "move"; }
+    Mod+Shift+9 { spawn "serpantinum" "msg" "workspace" "9" "move"; }
+    Mod+Shift+0 { spawn "serpantinum" "msg" "workspace" "10" "move"; }
+}

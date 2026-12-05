@@ -1,0 +1,10 @@
+include "config/env.kdl"
+include "config/input.kdl"
+include "config/output.kdl"
+include "config/layout.kdl"
+include "config/autostart.kdl"
+include "config/keybinds.kdl"
+cursor {
+    xcursor-theme "Ellen-Joe"
+    xcursor-size 24
+}
