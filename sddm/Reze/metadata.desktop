@@ -1,0 +1,8 @@
+[SddmGreeterTheme]
+Name=Reze
+Description=Reze theme
+Author=Favny
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+QtVersion=6
